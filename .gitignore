@@ -1,0 +1,27 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Data files (GitHub allows max 100MB per file)
+**/reviews_data.txt
+
+# Optional: Uncomment if you want to ignore all data files
+# *.csv
+# *.txt
+
+# Virtual Environment
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# OS files
+.DS_Store
+Thumbs.db
